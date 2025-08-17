@@ -1,0 +1,1 @@
+# Static mockup for Bristol Bay Creative\nOpen index.html or serve locally with `python3 -m http.server 8080`.\n

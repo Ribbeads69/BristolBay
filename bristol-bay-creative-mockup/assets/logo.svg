@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42" fill="none">
+  <circle cx="21" cy="21" r="20" stroke="#0e4b53" stroke-width="2" fill="#124e57"/>
+  <circle cx="21" cy="21" r="15" fill="#e9efe9"/>
+  <text x="21" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#124e57">BBC</text>
+</svg>
